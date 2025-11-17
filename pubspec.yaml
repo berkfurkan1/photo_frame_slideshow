@@ -1,0 +1,36 @@
+name: photo_frame_slideshow
+description: A photo frame slideshow application.
+
+publish_to: 'none' # Remove this line if you want to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # image_picker: Galeriden birden fazla resim seçmek için.
+  image_picker: ^1.0.7
+  
+  # wakelock: Slayt gösterisi sırasında ekranın açık kalması için.
+  wakelock_plus: ^1.2.1
+  
+  # provider: Ayarları (süre, saatler) ve resim listesini
+  #    sayfalar arasında kolayca yönetmek için.
+  provider: ^6.1.1
+  
+  # shared_preferences: Ayarlanan süre ve saatleri kaydetmek için.
+  shared_preferences: ^2.2.2
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
